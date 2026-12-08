@@ -3,5 +3,8 @@ function orderTotal(price, quantity) {
 }
 console.log(orderTotal(800, 5));
 
-let result = orderTotal(800, 5).toFixed(2);
+let result = orderTotal(800, 5).toLocaleString("en-ZA", {
+  style: "currency",
+  currency: "ZAR",
+});
 document.getElementById("total").textContent = result;
